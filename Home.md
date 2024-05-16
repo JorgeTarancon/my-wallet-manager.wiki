@@ -1,4 +1,4 @@
 Welcome to the my-wallet-manager wiki!
 
-Next step:
+Next steps:
 - Create orchestration (Airflow, Github Actions) to retrain model
